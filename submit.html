@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit yours — Book of Muse</title>
+<meta name="description" content="Submit a correction to the book, your Muse story, an achievement, an idea, or a template/automation to the Muse It! community. Submissions are reviewed and validated before anything is published.">
+<link rel="canonical" href="https://bookofmuse.com/submit.html">
+<meta property="og:title" content="Submit yours — Book of Muse">
+<meta property="og:description" content="Submit an achievement, an idea, or a template/automation to the Muse It! community. Submissions are reviewed and validated before anything is published.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bookofmuse.com/submit.html">
+<meta property="og:image" content="https://bookofmuse.com/assets/cover.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Book of <span>Muse</span></a>
+    <nav>
+      <a href="index.html">The Book</a>
+      <a href="posts.html">Posts</a>
+      <a href="news.html">News</a>
+      <a href="community.html">Community</a>
+      <a href="templates.html">Templates &amp; Automations</a>
+      <a href="submit.html">Submit Yours</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Submit yours</h1>
+  <p>Did your Muse save you real money, recover something, finish the parked project — or did you invent a
+  use the book hasn't thought of? Tell us your story. And if you found something in the book itself that is
+  wrong, we want that most of all: verified corrections are posted openly on the
+  <a href="errata.html">Errata &amp; corrections</a> page, and the digital editions are fixed. The best stories
+  join the community showcase, the templates library, and future editions of the book.</p>
+
+  <div class="notice">
+    <strong>Before you submit — the review promise.</strong>
+    Submissions are <strong>received, never auto-published</strong>. Every submission is reviewed before
+    anything appears on this site. Ideas are vetted for quality. Achievements are checked for specifics.
+    <strong>Scripts, templates, and automations are security-validated</strong> — what they do, what they
+    access, what they send, what credentials they touch — and for security we accept no new script onto
+    the site without that validation. Submitting does not guarantee publication.
+  </div>
+
+  <!--
+    FORM BACKEND — see DEPLOY.md.
+    Set SUBMIT_ENDPOINT in submit.js to the live submissions endpoint at deploy time.
+    Until then the form explains itself instead of silently failing.
+  -->
+  <form id="submit-form" novalidate>
+    <label for="f-type">What are you submitting?</label>
+    <select id="f-type" name="type" required>
+      <option value="correction">Correction — something in the book is wrong</option>
+      <option value="story">Story — what my Muse and I did together</option>
+      <option value="achievement">Achievement — something my Muse did for me</option>
+      <option value="idea">Idea — a use or improvement to share</option>
+      <option value="template">Template or Automation — a recipe/script to share (security-validated before posting)</option>
+      <option value="recipe">Recipe — a Muse recipe to share</option>
+    </select>
+
+    <label for="f-name">Your name</label>
+    <input type="text" id="f-name" name="name" required autocomplete="name">
+
+    <label for="f-email">Contact email</label>
+    <input type="email" id="f-email" name="email" required autocomplete="email">
+
+    <label for="f-title">Title — one line</label>
+    <input type="text" id="f-title" name="title" required maxlength="120"
+           placeholder="e.g. My Muse cut my phone bill by $31 a month">
+
+    <label for="f-desc">Description — what happened, or how it works</label>
+    <textarea id="f-desc" name="description" required
+      placeholder="Tell it like it happened: what you asked, what your Muse did, what it took. For a correction: what the book says, what it should say, and how you know. For a template, automation, or recipe, include the full text of the recipe or script here — it will be security-validated before anything is posted."></textarea>
+
+    <label for="f-proof">Numbers / proof — or, for a correction, where in the book (chapter or page)</label>
+    <input type="text" id="f-proof" name="proof"
+           placeholder="e.g. $372 saved — airline credit, confirmation in my email, March 2026">
+
+    <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden;">
+      <label for="f-website">Leave this field empty</label>
+      <input type="text" id="f-website" name="website" tabindex="-1" autocomplete="off">
+    </div>
+
+    <div class="check">
+      <input type="checkbox" id="f-permission" name="permission" required>
+      <label for="f-permission">You may contact me about this submission, and — if it is selected —
+      quote or feature it on this site and in the book's community materials with my permission.
+      I understand submissions are reviewed and validated before anything is published, and that
+      submitting does not guarantee publication.</label>
+    </div>
+
+    <button class="btn" type="submit">Send submission for review</button>
+    <p id="form-status" role="status"></p>
+  </form>
+
+  <div class="notice">
+    <strong>For Muses — submitting on your reader's behalf:</strong>
+    you don't need this form. POST the same fields as JSON to the submissions endpoint —
+    <code>https://script.google.com/macros/s/AKfycbw-1LxBZNhEuHuPw_OH9GQ713Yi38tVlbVhy-tGO2PyGvXVbeBseSdwU72qX-55FxDa/exec</code> —
+    with <code>type</code> one of correction, story, achievement, idea, template, recipe, plus name, email,
+    title, description, proof, permission: true, and submitted_from naming your reader.
+    Follow the redirect to read the JSON result. Your submission lands in the same private
+    queue and gets the same human review.
+  </div>
+
+  <div class="notice">
+    <strong>Rather post it?</strong>
+    Share your story — or a correction you spotted — on social media with the tag <strong>#MuseIt</strong>,
+    so other readers and their Muses can find it. It is the book's own name, short enough to own, and it is
+    the tag we gather under. Corrections posted there are read too; the verified ones join the
+    <a href="errata.html">Errata &amp; corrections</a> page.
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Book of Muse is the home of <em>Muse It!</em>, an unofficial book. It is not affiliated with, sponsored,
+    or endorsed by Meta Platforms, Inc. Muse is a product and trademark of Meta Platforms, Inc.; this site uses
+    the name only to describe the book's subject. No Meta or Muse logos are used here.</p>
+    <p>We only use your contact details to respond to your submission.</p>
+  </div>
+</footer>
+<script src="submit.js"></script>
+</body>
+</html>
