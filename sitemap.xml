@@ -5,6 +5,16 @@
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
   </url>
   <url>
     <loc>https://justmuse.it/posts.html</loc>
@@ -284,257 +294,312 @@
   </url>
   <url>
     <loc>https://justmuse.it/guides/play-with-your-muse.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/slay-with-your-muse.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/save-with-your-muse.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/love-with-your-muse.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/learn-with-your-muse.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/adult-with-your-muse.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/tame-with-your-muse.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/dream-with-your-muse.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/grow-with-your-muse.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/live-with-your-muse.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-inbox-triage.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-subscription-audit.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-trip-planning.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-family-logistics.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-health-records.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-training.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-paperwork.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-meeting-follow-ups.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-learning.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-writing-and-publishing.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-money-tracking.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-travel-days.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/what-is-a-personal-ai-agent.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-vs-chatbot.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/what-can-a-muse-see.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/do-you-need-to-be-technical.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/first-week-with-a-muse.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/when-a-muse-makes-mistakes.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/what-does-a-muse-cost.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/guides/muse-for-families.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://justmuse.it/ja/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
   </url>
   <url>
     <loc>https://justmuse.it/es/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
   </url>
   <url>
     <loc>https://justmuse.it/pt/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
   </url>
   <url>
     <loc>https://justmuse.it/ko/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
   </url>
   <url>
     <loc>https://justmuse.it/hi/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
   </url>
-  <url><loc>https://justmuse.it/ja/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://justmuse.it/ko/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://justmuse.it/es/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://justmuse.it/pt/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://justmuse.it/de/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://justmuse.it/fr/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://justmuse.it/cs/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://justmuse.it/hi/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://justmuse.it/de/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/fr/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/cs/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
+  </url>
   <url><loc>https://justmuse.it/christmas</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://justmuse.it/christmas-us-d</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://justmuse.it/christmas-us-f</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -548,4 +613,292 @@
   <url><loc>https://justmuse.it/christmas-in-f</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://justmuse.it/christmas-de-d</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://justmuse.it/christmas-de-f</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://justmuse.it/help.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/help.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/help.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/help.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/help.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/help.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/help.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/help.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/help.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/ja/help.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/help.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/help.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/help.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/help.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/help.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/help.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/help.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/help.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/es/help.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/help.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/help.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/help.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/help.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/help.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/help.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/help.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/help.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/pt/help.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/help.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/help.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/help.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/help.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/help.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/help.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/help.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/help.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/de/help.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/help.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/help.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/help.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/help.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/help.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/help.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/help.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/help.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/fr/help.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/help.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/help.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/help.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/help.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/help.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/help.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/help.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/help.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/cs/help.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/help.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/help.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/help.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/help.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/help.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/help.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/help.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/help.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/ko/help.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/help.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/help.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/help.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/help.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/help.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/help.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/help.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/help.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/hi/help.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/help.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/help.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/help.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/help.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/help.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/help.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/help.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/help.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/help.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/press.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/press.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/press.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/ja/press.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/press.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/press.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/es/press.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/press.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/press.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/pt/press.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/press.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/press.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/de/press.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/press.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/press.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/fr/press.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/press.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/press.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/cs/press.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/press.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/press.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/ko/press.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/press.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/press.html"/>
+  </url>
+  <url>
+    <loc>https://justmuse.it/hi/press.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/press.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/press.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://justmuse.it/de/press.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://justmuse.it/fr/press.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://justmuse.it/cs/press.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/press.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/press.html"/>
+  </url>
 </urlset>

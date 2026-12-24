@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bookofmuse.com/sitemap.xml
+Sitemap: https://justmuse.it/sitemap.xml
