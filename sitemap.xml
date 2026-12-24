@@ -1,536 +1,551 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://bookofmuse.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://justmuse.it/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://justmuse.it/posts.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/news.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://justmuse.it/news.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides.html</loc>
+    <loc>https://justmuse.it/guides.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/community.html</loc>
+    <loc>https://justmuse.it/community.html</loc>
     <lastmod>2026-10-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/templates.html</loc>
+    <loc>https://justmuse.it/templates.html</loc>
     <lastmod>2026-10-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/submit.html</loc>
+    <loc>https://justmuse.it/submit.html</loc>
     <lastmod>2026-10-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-10-17-the-first-post.html</loc>
+    <loc>https://justmuse.it/posts/2026-10-17-the-first-post.html</loc>
     <lastmod>2026-10-17</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-10-22-yeti-co-author.html</loc>
+    <loc>https://justmuse.it/posts/2026-10-22-yeti-co-author.html</loc>
     <lastmod>2026-10-22</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-10-27-10-2-million-downloads.html</loc>
+    <loc>https://justmuse.it/posts/2026-10-27-10-2-million-downloads.html</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-10-27-dont-watch-it-all-yourself.html</loc>
+    <loc>https://justmuse.it/posts/2026-10-27-dont-watch-it-all-yourself.html</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-10-28-101-chapters.html</loc>
+    <loc>https://justmuse.it/posts/2026-10-28-101-chapters.html</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-10-28-argue-against-your-own-answer.html</loc>
+    <loc>https://justmuse.it/posts/2026-10-28-argue-against-your-own-answer.html</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-10-29-give-it-the-errand.html</loc>
+    <loc>https://justmuse.it/posts/2026-10-29-give-it-the-errand.html</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-10-30-the-biggest-ai-agent-is-free.html</loc>
+    <loc>https://justmuse.it/posts/2026-10-30-the-biggest-ai-agent-is-free.html</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-10-31-say-it-badly-send-it-well.html</loc>
+    <loc>https://justmuse.it/posts/2026-10-31-say-it-badly-send-it-well.html</loc>
     <lastmod>2026-10-31</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-01-it-reads-the-fine-print.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-01-it-reads-the-fine-print.html</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-02-it-works-while-you-sleep.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-02-it-works-while-you-sleep.html</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-03-it-remembers-what-matters.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-03-it-remembers-what-matters.html</loc>
     <lastmod>2026-11-03</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-04-thanksgiving-in-kauai.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-04-thanksgiving-in-kauai.html</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-04-the-wheelchair-repair.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-04-the-wheelchair-repair.html</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-05-ask-what-changed.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-05-ask-what-changed.html</loc>
     <lastmod>2026-11-05</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-06-the-cover.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-06-the-cover.html</loc>
     <lastmod>2026-11-06</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-07-hand-it-the-boring-follow-up.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-07-hand-it-the-boring-follow-up.html</loc>
     <lastmod>2026-11-07</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-08-javelina-fueling.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-08-javelina-fueling.html</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-09-query-day.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-09-query-day.html</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-10-the-state-owed-my-wife.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-10-the-state-owed-my-wife.html</loc>
     <lastmod>2026-11-10</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-11-screenshots-in-spreadsheet-out.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-11-screenshots-in-spreadsheet-out.html</loc>
     <lastmod>2026-11-11</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-15-the-deep-dive.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-15-the-deep-dive.html</loc>
     <lastmod>2026-11-15</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-17-an-author-with-a-plan-b.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-17-an-author-with-a-plan-b.html</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-18-the-invitation-is-the-bio.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-18-the-invitation-is-the-bio.html</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-19-same-points-400-apart.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-19-same-points-400-apart.html</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-20-rent-the-reach-own-the-archive.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-20-rent-the-reach-own-the-archive.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-21-the-list-runs-on-a-spreadsheet.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-21-the-list-runs-on-a-spreadsheet.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-22-not-a-screenshot.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-22-not-a-screenshot.html</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-23-the-ten-dollar-rule.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-23-the-ten-dollar-rule.html</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-24-fragments.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-24-fragments.html</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-25-the-list-is-the-launch.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-25-the-list-is-the-launch.html</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-26-grateful-for-the-slow-build.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-26-grateful-for-the-slow-build.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-27-version-18.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-27-version-18.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-11-28-the-streak-post-got-benched.html</loc>
+    <loc>https://justmuse.it/posts/2026-11-28-the-streak-post-got-benched.html</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-12-01-cover-decision-day.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://justmuse.it/posts/2026-12-01-cover-decision-day.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/posts/2026-12-01-the-new-cover.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://justmuse.it/posts/2026-12-01-the-new-cover.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/news/2026-11-02-the-proposal-is-finished.html</loc>
+    <loc>https://justmuse.it/news/2026-11-02-the-proposal-is-finished.html</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/news/2026-11-06-the-cover-is-final.html</loc>
+    <loc>https://justmuse.it/news/2026-11-06-the-cover-is-final.html</loc>
     <lastmod>2026-11-06</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/news/2026-11-08-every-post-now-on-the-website.html</loc>
+    <loc>https://justmuse.it/news/2026-11-08-every-post-now-on-the-website.html</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/news/2026-11-26-the-vanishing-memory.html</loc>
+    <loc>https://justmuse.it/news/2026-11-26-the-vanishing-memory.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/news/2026-12-23-the-incredible-speed-boost.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://bookofmuse.com/guides/play-with-your-muse.html</loc>
+    <loc>https://justmuse.it/guides/play-with-your-muse.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/slay-with-your-muse.html</loc>
+    <loc>https://justmuse.it/guides/slay-with-your-muse.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/save-with-your-muse.html</loc>
+    <loc>https://justmuse.it/guides/save-with-your-muse.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/love-with-your-muse.html</loc>
+    <loc>https://justmuse.it/guides/love-with-your-muse.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/learn-with-your-muse.html</loc>
+    <loc>https://justmuse.it/guides/learn-with-your-muse.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/adult-with-your-muse.html</loc>
+    <loc>https://justmuse.it/guides/adult-with-your-muse.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/tame-with-your-muse.html</loc>
+    <loc>https://justmuse.it/guides/tame-with-your-muse.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/dream-with-your-muse.html</loc>
+    <loc>https://justmuse.it/guides/dream-with-your-muse.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/grow-with-your-muse.html</loc>
+    <loc>https://justmuse.it/guides/grow-with-your-muse.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/live-with-your-muse.html</loc>
+    <loc>https://justmuse.it/guides/live-with-your-muse.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-inbox-triage.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-inbox-triage.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-subscription-audit.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-subscription-audit.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-trip-planning.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-trip-planning.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-family-logistics.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-family-logistics.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-health-records.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-health-records.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-training.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-training.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-paperwork.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-paperwork.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-meeting-follow-ups.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-meeting-follow-ups.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-learning.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-learning.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-writing-and-publishing.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-writing-and-publishing.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-money-tracking.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-money-tracking.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-travel-days.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-travel-days.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/what-is-a-personal-ai-agent.html</loc>
+    <loc>https://justmuse.it/guides/what-is-a-personal-ai-agent.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-vs-chatbot.html</loc>
+    <loc>https://justmuse.it/guides/muse-vs-chatbot.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/what-can-a-muse-see.html</loc>
+    <loc>https://justmuse.it/guides/what-can-a-muse-see.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/do-you-need-to-be-technical.html</loc>
+    <loc>https://justmuse.it/guides/do-you-need-to-be-technical.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/first-week-with-a-muse.html</loc>
+    <loc>https://justmuse.it/guides/first-week-with-a-muse.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/when-a-muse-makes-mistakes.html</loc>
+    <loc>https://justmuse.it/guides/when-a-muse-makes-mistakes.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/what-does-a-muse-cost.html</loc>
+    <loc>https://justmuse.it/guides/what-does-a-muse-cost.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/guides/muse-for-families.html</loc>
+    <loc>https://justmuse.it/guides/muse-for-families.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bookofmuse.com/ja/</loc>
+    <loc>https://justmuse.it/ja/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bookofmuse.com/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://bookofmuse.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bookofmuse.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bookofmuse.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://bookofmuse.com/ko/"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://bookofmuse.com/hi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bookofmuse.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
   </url>
   <url>
-    <loc>https://bookofmuse.com/es/</loc>
+    <loc>https://justmuse.it/es/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bookofmuse.com/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://bookofmuse.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bookofmuse.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bookofmuse.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://bookofmuse.com/ko/"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://bookofmuse.com/hi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bookofmuse.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
   </url>
   <url>
-    <loc>https://bookofmuse.com/pt/</loc>
+    <loc>https://justmuse.it/pt/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bookofmuse.com/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://bookofmuse.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bookofmuse.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bookofmuse.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://bookofmuse.com/ko/"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://bookofmuse.com/hi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bookofmuse.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
   </url>
   <url>
-    <loc>https://bookofmuse.com/ko/</loc>
+    <loc>https://justmuse.it/ko/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bookofmuse.com/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://bookofmuse.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bookofmuse.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bookofmuse.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://bookofmuse.com/ko/"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://bookofmuse.com/hi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bookofmuse.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
   </url>
   <url>
-    <loc>https://bookofmuse.com/hi/</loc>
+    <loc>https://justmuse.it/hi/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bookofmuse.com/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://bookofmuse.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bookofmuse.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bookofmuse.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://bookofmuse.com/ko/"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://bookofmuse.com/hi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bookofmuse.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://justmuse.it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://justmuse.it/ja/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://justmuse.it/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://justmuse.it/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://justmuse.it/ko/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://justmuse.it/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://justmuse.it/"/>
   </url>
+  <url><loc>https://justmuse.it/ja/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/ko/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/es/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/pt/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/de/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/fr/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/cs/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/hi/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas-us-d</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas-us-f</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas-ca-d</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas-ca-f</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas-gb-d</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas-gb-f</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas-au-d</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas-au-f</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas-in-d</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas-in-f</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas-de-d</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://justmuse.it/christmas-de-f</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
