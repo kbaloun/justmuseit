@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f6f1e7">
 <meta name="robots" content="noindex">
-<title>Darujte Muse It! — $5</title>
-<meta name="description" content="Doručíme okamžitě e-mailem, v jazyce příjemce, s vaší zprávou.">
-<link rel="canonical" href="https://bookofmuse.com/cs/gift/">
+<title>Daruj Muse It! — $5</title>
+<meta name="description" content="Pošleme hned e-mailem, v jazyce obdarovaného a s tvojí zprávou.">
+<link rel="canonical" href="https://justmuse.it/cs/gift/">
 <meta property="og:title" content="Darujte Muse It! — $5">
-<meta property="og:description" content="Doručíme okamžitě e-mailem, v jazyce příjemce, s vaší zprávou.">
+<meta property="og:description" content="Pošleme hned e-mailem, v jazyce obdarovaného a s tvojí zprávou.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://bookofmuse.com/cs/gift/">
-<meta property="og:image" content="https://bookofmuse.com/assets/cover-cs.jpg">
+<meta property="og:url" content="https://justmuse.it/cs/gift/">
+<meta property="og:image" content="https://justmuse.it/assets/cover-cs.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Darujte Muse It! — $5">
-<meta name="twitter:description" content="Doručíme okamžitě e-mailem, v jazyce příjemce, s vaší zprávou.">
-<meta name="twitter:image" content="https://bookofmuse.com/assets/cover-cs.jpg">
+<meta name="twitter:description" content="Pošleme hned e-mailem, v jazyce obdarovaného a s tvojí zprávou.">
+<meta name="twitter:image" content="https://justmuse.it/assets/cover-cs.jpg">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/delica.css?v=20261227qa">
 <!-- Meta Pixel Code -->
@@ -38,20 +38,21 @@ src="https://www.facebook.com/tr?id=1911207853236430&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 <script src="/buy-config.js"></script>
 <script src="/paddle-config.js"></script>
-<script src="/paddle-checkout.js?v=20261224b" defer></script>
+<script src="/paddle-checkout.js?v=20261229qa2736" defer></script>
 </head>
 <body>
 <main class="wrap">
-  <h1>Darujte <em>Muse It!</em> — $5</h1>
-  <p>Doručíme okamžitě e-mailem, v jazyce příjemce, s vaší zprávou.</p>
-  <form id="gift-form">
-    <label>E-mail příjemce <input id="gift-email" type="email" required></label>
-    <label>Jazyk příjemce <select id="gift-lang"><option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="es">Español</option><option value="pt">Português</option><option value="cs" selected>Čeština</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="hi">हिन्दी</option></select></label>
-    <label>Zpráva k dárku (nepovinné) <textarea id="gift-msg" maxlength="500"></textarea></label>
+  <h1>Daruj <em>Muse It!</em> — $5</h1>
+  <p>Pošleme hned e-mailem, v jazyce obdarovaného a s tvojí zprávou.</p>
+  <form id="gift-form" onsubmit="return false">
+    <label>E-mail obdarovaného <input id="gift-email" name="recipient_email" type="email" required autocomplete="off" autocorrect="off" inputmode="email" autocapitalize="off" spellcheck="false"></label>
+    <label>Jazyk obdarovaného <select id="gift-lang" name="recipient_language"><option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="es">Español</option><option value="pt">Português</option><option value="cs" selected>Čeština</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="hi">हिन्दी</option></select></label>
+    <label>Tvoje zpráva (nepovinné) <textarea id="gift-msg" name="gift_message" maxlength="500"></textarea></label>
     <button type="submit">Darovat za $5</button>
     <p id="gift-note"></p>
   </form>
+<noscript><p>Please enable JavaScript, or email karel@safertogether.us and we will help you send a gift.</p></noscript>
 </main>
-<script src="/gift.js?v=20261227qa"></script>
+<script src="/gift.js?v=20261229qa2736"></script>
 </body>
 </html>
